@@ -1,5 +1,5 @@
-Welcome to the AllenSDK wiki
------------------------------
+Allen SDK Announcements
+-----------------------
 We will be using this page to post announcements of new or changed data, major code changes, and other related notifications.  If you are someone who uses our data and tools in your research or would like to be notified of any changes, please [send us a message](http://allins.convio.net/site/PageServer?pagename=send_us_a_message) to be added to this mailing list. Please state that you’d like to be notified of code or data changes in the body of your message.
 
 | Date        | Announcements |
