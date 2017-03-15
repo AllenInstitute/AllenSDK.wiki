@@ -6,3 +6,4 @@ We will be using this page to post announcements of new or changed data, major c
 | ----------- | ------------ |
 | Feb 23 2017 | [A Note to Users of the Allen Brain Observatory – Visual Coding Data](https://github.com/AllenInstitute/AllenSDK/wiki/A-Note-to-Users-of-the-Allen-Brain-Observatory-%E2%80%93-Visual-Coding-Data) |
 | Oct 28 2016 | [Release Notes (0.12.4)](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.12.4)) |
+| Mar 16 2017 | [Release Notes (0.13.0)](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.13.0)) |
