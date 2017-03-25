@@ -1,6 +1,6 @@
 The 0.13.1 release contains a few bug fixes addressed shortly after 0.13.0 was released.
     
-    issue #35: structure masks at different resolutions were overwriting each other
+    issue #34: deprecated stateful methods in GlifApi in favor of stateless versions.
     issue #42: broken caching behavior in MouseConnectivityCache
     broken GLIF documentation/examples
 
