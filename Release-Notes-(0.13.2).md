@@ -15,4 +15,5 @@ Code changes include:
 * [get_ophys_experiments()](http://alleninstitute.github.io/AllenSDK/allensdk.core.html#allensdk.core.brain_observatory_cache.BrainObservatoryCache.get_ophys_experiments) accepts a list of cell_specimen_ids as an additional filter
 * [get_ophys_experiments()](http://alleninstitute.github.io/AllenSDK/allensdk.core.html#allensdk.core.brain_observatory_cache.BrainObservatoryCache.get_ophys_experiments) returns “acquisition_age_days” instead of “age_days”. The new field describes the age of the animal on the day of experiment acquisition.
 * [get_experiment_containers()](http://alleninstitute.github.io/AllenSDK/allensdk.core.html#allensdk.core.brain_observatory_cache.BrainObservatoryCache.get_experiment_containers) no longer returns “age_days”.
+
 To find out more, take a look at our [CHANGELOG](http://github.com/AllenInstitute/AllenSDK/blob/master/CHANGELOG.md).
