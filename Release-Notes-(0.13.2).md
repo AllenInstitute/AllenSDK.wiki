@@ -1,8 +1,6 @@
 The 0.13.2 release is a major update for the Brain Observatory modules and data. All Brain Observatory NWB files have been regenerated, and a large number of new experiments have been released. All NWB files now contain demixed traces. These traces are used for neuropil subtraction and dF/F computation, so those traces are affected as well.
 
-To replace your NWB files and get an updated list of experiments and metrics, find and rename the directory containing your BrainObservatoryCache manifest.  You should now re-run your scripts for accessing data and they will be re-downloaded.
-
-To get new lists of experiments and metadata, please delete/rename the directory container the Brain Observatory manifest. The new files are a bit larger because of the new traces.
+To get new lists of experiments and metadata, please delete/rename the directory containing the `BrainObservatoryCache` manifest. You can then re-run your data access scripts and the new data will be downloaded.  The new NWB files are a bit larger because of the new traces.
 
 The cross-session alignment algorithm has been updated and re-run, so **all cell specimen IDs have changed**. We have built a mapping table to help map from previous cell IDs to new cell IDs available here: [cell_specimen_mapping.csv](http://api.brain-map.org/api/v2/well_known_file_download/590985414). For examples of how to download the file with the SDK and use it to map between IDs, see this [notebook](http://alleninstitute.github.io/AllenSDK/_static/examples/nb/cell_specimen_mapping.html).
 
