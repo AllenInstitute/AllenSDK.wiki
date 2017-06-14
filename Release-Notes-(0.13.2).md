@@ -1,6 +1,6 @@
 The 0.13.2 release is a major update for the Brain Observatory modules and data. All Brain Observatory NWB files have been regenerated, and a large number of new experiments have been released. All NWB files now contain demixed traces. These traces are used for neuropil subtraction and dF/F computation, so those traces are affected as well.
 
-To replace your NWB files and get an updated list of experiments, metrics, and NWB files, find and rename the directory containing your BrainObservatoryCache manifest.  You should now re-run your scripts for accessing data and they will be re-downloaded.
+To replace your NWB files and get an updated list of experiments and metrics, find and rename the directory containing your BrainObservatoryCache manifest.  You should now re-run your scripts for accessing data and they will be re-downloaded.
 
 To get new lists of experiments and metadata, please delete/rename the directory container the Brain Observatory manifest. The new files are a bit larger because of the new traces.
 
