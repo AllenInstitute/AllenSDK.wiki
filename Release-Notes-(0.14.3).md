@@ -4,7 +4,7 @@ The 0.14.3 release coincides with the first release of human data and models in 
 
 Users of the ``CellTypesCache`` can filter for cells based on the species of the cell’s donor using the ``species`` argument of ``get_cells()``. Examples of this are shown in the metadata filtering section of the example Jupyter notebook.
 
-The Allen Mouse Brain Connectivity Atlas contains over 350 new data sets and structure unionize records have been completely reprocessed with updated 3D annotations of the Common Coordinate Framework. The structure ontology contains new structures, with annotations have changing the most. The ``MouseConnectivityCache`` get_annotation_volume method will by default return a new volume by default. You can choose which version of annotations you would like using the ``ccf_version`` argument to the ``MouseConnectivityCache`` constructor.
+The Allen Mouse Brain Connectivity Atlas contains over 350 new data sets and structure unionize records have been completely reprocessed with updated 3D annotations of the Common Coordinate Framework. The structure ontology contains new structures, with subcortical annotations having changed the most. The ``MouseConnectivityCache`` get_annotation_volume method will by default return a new volume by default. You can choose which version of annotations you would like using the ``ccf_version`` argument to the ``MouseConnectivityCache`` constructor.
 
 To access new experiments and unionize records, you will need to remove a number of files in your manifest directory so that MouseConnectivityCache will know to download the new copies:
 
