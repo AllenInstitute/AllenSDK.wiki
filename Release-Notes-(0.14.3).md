@@ -1,4 +1,21 @@
-# Data Release October 19, 2017
+# Software Release Notes
+
+The 0.14.3 release coincides with the first release of human data and models in the Allen Cell Types Database and a complete requantification of structure unionize records in the Allen Mouse Brain Connectivity Atlas based on a new revision of the Common Coordinate Framework structure ontology and voxel annotations.
+
+Users of the ``CellTypesCache`` can filter for cells based on the species of the cell’s donor using the ``species`` argument of ``get_cells()``. Examples of this are shown in the metadata filtering section of the example Jupyter notebook.
+
+The Allen Mouse Brain Connectivity Atlas contains over 350 new data sets and structure unionize records have been completely reprocessed with updated 3D annotations of the Common Coordinate Framework. The structure ontology contains new structures, with annotations have changing the most. The ``MouseConnectivityCache`` get_annotation_volume method will by default return a new volume by default. You can choose which version of annotations you would like using the ``ccf_version`` argument to the ``MouseConnectivityCache`` constructor.
+
+To access new experiments and unionize records, you will need to remove a number of files in your manifest directory so that MouseConnectivityCache will know to download the new copies:
+
+* ``MouseConnectivityCache`` manifest JSON
+* ``experiments.json``
+* ``structures.json``
+* ``structure_unionizes.csv`` (one per experiment within experiment subdirectories)
+
+You can then call the ``MouseConnectivityCache`` ``get_experiments``, ``get_structure_tree``, and ``get_structure_unionizes`` methods to download the files above.
+
+# Data Release Notes
 
 The latest updates to the online public resources available through the Allen Brain Atlas data portal were released on October 19, 2017. The Allen Cell Types Database now contains cells from human cortex, in addition to more cells from the mouse visual system and other cortical areas.  A new version of the Allen Mouse Common Coordinate Framework has been released, with more detailed anatomical structure delineations in the Allen Mouse Brain Reference Atlas, and new data and tools in the Allen Mouse Brain Connectivity Atlas.
 
