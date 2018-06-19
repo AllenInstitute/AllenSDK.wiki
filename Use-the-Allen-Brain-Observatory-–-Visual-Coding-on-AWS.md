@@ -16,9 +16,14 @@ Learn more about the design of the experiment, the stimulus protocol of each ses
 
 ## Access Data in S3 via Allen SDK
 
-The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). The instructions below walk through the steps necessary for creating a Jupyter notebook instance and using this data set.
+The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). 
 
-### Option 1: Create a SageMaker Jupyter Notebook Instance via the Launch Button
+The instructions below walk through the steps necessary for creating a Jupyter notebook instance and using this data set.  A couple important points:
+
+1. The template below uses a customized AWS SageMaker template that comes preconfigured with a large number of environments.  We pre-installed allensdk into the `conda_python2` and `conda_python3` environments 
+2. Make sure you create your instance in the us-west-2 region -- that's where our bucket lives.
+
+### Option 1: Create a Jupyter Notebook Instance via the Launch Button
 
 1. Click on [![](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=allen-brain-observatory&templateURL=https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml)
 2. Continue clicking next until you get to the review page.
@@ -28,7 +33,7 @@ You will be redirected to the Cloudformation page. Wait for the template to be c
 
 The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
 
-### Option 2: Create a SageMaker Jupyter Notebook Instance via the AWS CLI
+### Option 2: Create a Jupyter Notebook Instance via the AWS CLI
 
 1. Install the AWS CLI by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/installing.html).
 2. Configure your machine to use your AWS account by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
@@ -43,7 +48,7 @@ The URL of the notebook instance is the following: https://allen-brain-observato
 
 ## Play with the Data
 
-The allensdk is installed in python2 (conda_python2) and python3 (conda_python3) environments.  Once your notebook is running, you can access frames of a video like this:
+Once your notebook is running, you can access frames of a video like this:
 
 ```python
 # imports 
@@ -70,7 +75,7 @@ plt.show()
 
 You can also access the dF/F traces of an experiment like this:
 ```python
-ds = boc.get_ophys_experiment_data(exp['id'])
+ds = boc.get_ophys_experiment_data(exp['id']
 t, dff = ds.get_dff_traces()
 plt.plot(t, dff[0])
 plt.show()
