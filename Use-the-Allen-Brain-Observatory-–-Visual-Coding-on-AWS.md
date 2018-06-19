@@ -32,7 +32,7 @@ The URL of the notebook instance is the following: https://allen-brain-observato
 
 1. Install the AWS CLI by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/installing.html).
 2. Configure your machine to use your AWS account by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
-3. Download the template from here: https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml
+3. Download the template from [here](https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml).
 4. Run the following command in the directory where you downloaded the template and wait for the instance to be created
 ```
 aws cloudformation create-stack --stack-name allen-brain-observatory --template-body file://./allen-brain-observatory-sagemaker.yml --capabilities CAPABILITY_IAM
@@ -43,7 +43,7 @@ The URL of the notebook instance is the following: https://allen-brain-observato
 
 ## Play with the Data
 
-Once your notebook is running, you can access frames of a video like this:
+The allensdk is installed in python2 (conda_python2) and python3 (conda_python3) environments.  Once your notebook is running, you can access frames of a video like this:
 
 ```python
 import h5py
