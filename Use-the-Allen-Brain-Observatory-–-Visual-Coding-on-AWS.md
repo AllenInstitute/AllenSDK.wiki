@@ -12,11 +12,11 @@ In this data set, we record from a single population of neurons while the mouse 
 * locally sparse noise, natural movies (clip 1, clip 2)
 
 We call the combination of the three recordings from a single population of neurons an “experiment container.”  Each session has a separate NWB file with cell-level response data, for a total of 3 NWB files in each experiment container. 
-Learn more about the design of the experiment, the stimulus protocol of each session, and the organization of the data on our web site (http://observatory.brain-map.org/visualcoding) and in our technical whitepapers (http://help.brain-map.org/display/observatory/Documentation). 
+Learn more about the design of the experiment, the stimulus protocol of each session, and the organization of the data on our [web site](http://observatory.brain-map.org/visualcoding) and in our [technical whitepapers](http://help.brain-map.org/display/observatory/Documentation). 
 
 ## Access Data in S3 via Allen SDK
 
-The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In order to use the data set, you need to have an AWS account. You can create an AWS account by following the instructions here: https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/. The instructions below walk through the steps necessary for creating a Jupyter notebook instance and using this data set.
+The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). The instructions below walk through the steps necessary for creating a Jupyter notebook instance and using this data set.
 
 ### Option 1: Create a SageMaker Jupyter Notebook Instance via the Launch Button
 
@@ -24,18 +24,19 @@ The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In 
 2. Continue clicking next until you get to the review page.
 3. On the review page, check the checkbox that allows the AWS Cloudformation to create roles and click on Create.
 You will be redirected to the Cloudformation page. Wait for the template to be created.
-4. You can check the status of the notebook instance here: https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances 
+4. You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances).
 
 The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
 
 ### Option 2: Create a SageMaker Jupyter Notebook Instance via the AWS CLI
 
-1. Install the AWS CLI. The instructions are here: https://docs.aws.amazon.com/cli/latest/userguide/installing.html
-2. Configure your machine to use your AWS account. The instructions are here: https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html
+1. Install the AWS CLI by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/installing.html).
+2. Configure your machine to use your AWS account by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
 3. Download the template from here: https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml
 4. Run the following command in the directory where you downloaded the template and wait for the instance to be created
-> aws cloudformation create-stack --stack-name allen-brain-observatory --template-body file://./allen-brain-observatory-sagemaker.yml --capabilities CAPABILITY_IAM
-
-You can check the status of the notebook instance here: https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances 
+```
+aws cloudformation create-stack --stack-name allen-brain-observatory --template-body file://./allen-brain-observatory-sagemaker.yml --capabilities CAPABILITY_IAM
+```
+You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). 
 
 The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
