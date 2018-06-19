@@ -18,7 +18,7 @@ The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in a
 
 ### Bucket Organization
 ```
-.
+visual-coding-2p
 ├── manifest.json              # used by AllenSDK to look up file paths
 ├── experiment_containers.csv  # metadata for each container (area, imaging depth, etc)
 ├── ophys_experiments.csv      # metadata for each experiment session 
