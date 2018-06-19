@@ -40,3 +40,14 @@ aws cloudformation create-stack --stack-name allen-brain-observatory --template-
 You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). 
 
 The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
+
+## Play with the Data
+
+Once your notebook is running, you can access frames of a video like this:
+
+```python
+import h5py
+import matplotlib.pyplot as plt
+%matplotlib inline
+
+
