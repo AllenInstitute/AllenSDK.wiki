@@ -41,9 +41,8 @@ The instructions below walk through the steps necessary for creating a Jupyter n
 2. Continue clicking next until you get to the review page.
 3. On the review page, check the checkbox that allows the AWS Cloudformation to create roles and click on Create.
 You will be redirected to the Cloudformation page. Wait for the template to be created.
-4. You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances).
 
-The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
+You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
 
 **Option 2: Create a Jupyter Notebook Instance via the AWS CLI**
 
@@ -54,9 +53,7 @@ The URL of the notebook instance is the following: https://allen-brain-observato
 ```
 aws cloudformation create-stack --stack-name allen-brain-observatory --template-body file://./allen-brain-observatory-sagemaker.yml --capabilities CAPABILITY_IAM
 ```
-You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). 
-
-The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
+You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
 
 ## Play with the Data
 
