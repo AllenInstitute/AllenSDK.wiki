@@ -17,6 +17,9 @@ Learn more about the design of the experiment, the stimulus protocol of each ses
 The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in an S3 bucket. In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). 
 
 ### Bucket Organization
+
+The S3 bucket is located here: [arn:aws:s3:::allen-brain-observatory](https://console.aws.amazon.com/s3/buckets/allen-brain-observatory/).  It is organized as follows:
+
 ```
 visual-coding-2p
 ├── manifest.json              # used by AllenSDK to look up file paths
