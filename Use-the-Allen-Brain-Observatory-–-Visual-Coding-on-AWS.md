@@ -57,7 +57,7 @@ You can check the status of the notebook instance [here](https://us-west-2.conso
 
 ## Play with the Data
 
-Once your notebook is running, you can access frames of a video like this:
+Once your notebook is running (remember to use the `conda_python2` or `conda_python3` environment!), you can access frames of a video like this:
 
 ```python
 # imports 
