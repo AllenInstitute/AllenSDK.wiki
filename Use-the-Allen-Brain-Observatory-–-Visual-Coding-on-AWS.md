@@ -17,16 +17,22 @@ Learn more about the design of the experiment, the stimulus protocol of each ses
 The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in an S3 bucket. In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). 
 
 ### Bucket Organization
+```
+.
+├── manifest.json                           # used by AllenSDK to look up file paths
+├── experiment_containers.csv               # metadata for each container (area, imaging depth, etc)
+├── ophys_experiments.csv                   # metadata for each experiment session 
+├── ophys_experiment_data
+│   ├── <experiment_id>.nwb                 # traces, running speed, etc per experiment session
+│   └── ...      
+├── ophys_experment_analysis
+│   ├── <experiment_id>_<session_name>.h5   # analysis files per experiment session
+│   └── ...                 
+└── ophys_movies
+    ├── ophys_experiment_<experiment_id>.h5 # motion-corrected video per experiment session
+    └── ...                            
 
-* `manifest.json`: used by AllenSDK to look up file paths
-* `experiment_containers.csv`: metadata for each container (area, imaging depth, etc)
-* `ophys_experiments.csv`: metadata for each experiment session 
-* `ophys_experiment_data`
-  * `<experiment_id>.nwb`: traces, running speed, etc per experiment session
-* `ophys_experment_analysis`
-  * `<experiment_id>_<session_name>.h5`: analysis files per experiment session
-* `ophys_movies`
-  * `ophys_experiment_<experiment_id>.h5`: motion-corrected video per experiment session
+```
 
 ### Jupyter Notebook Launch Instructions
 
