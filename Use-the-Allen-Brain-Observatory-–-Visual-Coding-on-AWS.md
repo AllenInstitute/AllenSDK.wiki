@@ -49,5 +49,5 @@ Once your notebook is running, you can access frames of a video like this:
 import h5py
 import matplotlib.pyplot as plt
 %matplotlib inline
-
+```
 
