@@ -65,5 +65,13 @@ f = h5py.File(movie_path,'r')
 frames = f["data"][:10,:,:]
 f.close()
 plt.imshow(frames[0])
+plt.show()
 ```
 
+You can also access the dF/F traces of an experiment like this:
+```python
+ds = boc.get_ophys_experiment_data(exp['id'])
+t, dff = ds.get_dff_traces()
+plt.plot(t, dff[0])
+plt.show()
+```
