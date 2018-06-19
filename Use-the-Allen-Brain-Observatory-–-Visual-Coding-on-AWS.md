@@ -35,7 +35,7 @@ The instructions below walk through the steps necessary for creating a Jupyter n
 1. The template below uses a customized AWS SageMaker template that comes preconfigured with a large number of environments.  We pre-installed allensdk into the `conda_python2` and `conda_python3` environments 
 2. Make sure you create your instance in the us-west-2 region -- that's where our bucket lives.
 
-### Option 1: Create a Jupyter Notebook Instance via the Launch Button
+**Option 1: Create a Jupyter Notebook Instance via A Launch Button**
 
 1. Click on [![](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=allen-brain-observatory&templateURL=https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml)
 2. Continue clicking next until you get to the review page.
@@ -45,7 +45,7 @@ You will be redirected to the Cloudformation page. Wait for the template to be c
 
 The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
 
-### Option 2: Create a Jupyter Notebook Instance via the AWS CLI
+**Option 2: Create a Jupyter Notebook Instance via the AWS CLI**
 
 1. Install the AWS CLI by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/installing.html).
 2. Configure your machine to use your AWS account by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
