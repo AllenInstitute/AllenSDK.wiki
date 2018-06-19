@@ -19,19 +19,18 @@ The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in a
 ### Bucket Organization
 ```
 .
-├── manifest.json                           # used by AllenSDK to look up file paths
-├── experiment_containers.csv               # metadata for each container (area, imaging depth, etc)
-├── ophys_experiments.csv                   # metadata for each experiment session 
-├── ophys_experiment_data
-│   ├── <experiment_id>.nwb                 # traces, running speed, etc per experiment session
+├── manifest.json              # used by AllenSDK to look up file paths
+├── experiment_containers.csv  # metadata for each container (area, imaging depth, etc)
+├── ophys_experiments.csv      # metadata for each experiment session 
+├── ophys_experiment_data      # traces, running speed, etc per experiment session
+│   ├── <experiment_id>.nwb                 
 │   └── ...      
-├── ophys_experment_analysis
-│   ├── <experiment_id>_<session_name>.h5   # analysis files per experiment session
+├── ophys_experment_analysis   # analysis files per experiment session
+│   ├── <experiment_id>_<session_name>.h5   
 │   └── ...                 
-└── ophys_movies
-    ├── ophys_experiment_<experiment_id>.h5 # motion-corrected video per experiment session
+└── ophys_movies               # motion-corrected video per experiment session
+    ├── ophys_experiment_<experiment_id>.h5 
     └── ...                            
-
 ```
 
 ### Jupyter Notebook Launch Instructions
