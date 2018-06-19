@@ -20,7 +20,7 @@ The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In 
 
 ### Creating a SageMaker Jupyter Notebook Instance via the Launch Button
 
-1. Click on (![https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=allen-brain-observatory&templateURL=https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml]https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)
+1. Click on ![https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=allen-brain-observatory&templateURL=https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)
 2. Continue clicking next until you get to the review page.
 3. On the review page, check the checkbox that allows the AWS Cloudformation to create roles and click on Create.
 You will be redirected to the Cloudformation page. Wait for the template to be created.
