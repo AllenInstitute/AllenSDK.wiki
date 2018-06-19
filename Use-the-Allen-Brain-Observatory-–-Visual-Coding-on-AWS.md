@@ -26,7 +26,7 @@ The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in a
 * `ophys_experment_analysis`
   * `<experiment_id>_<session_name>.h5`: analysis files per experiment session
 * `ophys_movies`
-  * `<experiment_id>.h5`: motion-corrected video per experiment session
+  * `ophys_experiment_<experiment_id>.h5`: motion-corrected video per experiment session
 
 ### Jupyter Notebook Launch Instructions
 
