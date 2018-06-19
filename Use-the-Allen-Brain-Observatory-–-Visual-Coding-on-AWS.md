@@ -94,8 +94,8 @@ plt.show()
 ```
 For more detailed examples, take a look at the [Allen SDK documentation page](http://alleninstitute.github.io/AllenSDK/brain_observatory.html).
 
-# Contact
+## Contact
 If you have questions about the data or the Allen SDK, open an issue on the Allen SDK issue tracker or ask a question on Stack Overflow with the ‘allen-sdk’ tag.
 
-# License
+## License
 The data in this data set is provided under a non-commercial use policy.  Look at our terms of use for more details: http://www.alleninstitute.org/legal/terms-use/.
