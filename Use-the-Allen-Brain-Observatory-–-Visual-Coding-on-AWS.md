@@ -48,6 +48,18 @@ The allensdk is installed in python2 (conda_python2) and python3 (conda_python3)
 ```python
 import h5py
 import matplotlib.pyplot as plt
+from allensdk.core.brain_observatory_cache import BrainObservatoryCache
 %matplotlib inline
+
+boc = BrainObservatoryCache(manifest_file='/data/allen-brain-observatory/visual-coding-2p/manifest.json')
+exps = boc.get_ophys_experiments()
+
+# pick the first experiment
+exp = exps[0]
+movie_path = '/data/allen-brain-observatory/visual-coding-2p/ophys_movies/%d.h5" % exp['id']
+f = h5py.File(movie_path,'r')
+frames = f["data"][:10,:,:]
+f.close()
+plt.imshow(frames[0])
 ```
 
