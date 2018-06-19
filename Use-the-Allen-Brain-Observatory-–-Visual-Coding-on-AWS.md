@@ -16,7 +16,19 @@ Learn more about the design of the experiment, the stimulus protocol of each ses
 
 ## Access Data in S3 via Allen SDK
 
-The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS). In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). 
+The Allen Brain Observatory data set is hosted on Amazon Web Services (AWS) in an S3 bucket. In order to use the data set, you need to have an AWS account. You can create an AWS account by following [these instructions](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). 
+
+The S3 bucket is organized as follows:
+* `manifest.json`: used by AllenSDK to look up file paths
+* `experiment_containers.csv`: metadata for each container (area, imaging depth, etc)
+* `ophys_experiments.csv`: metadata for each experiment session 
+* `ophys_experiment_data`
+  * `<experiment_id>.nwb`: traces, running speed, etc per experiment session
+* `ophys_experment_analysis`
+  * `<experiment_id>_<session_name>.h5`: analysis files per experiment session
+* `ophys_movies`
+  * `<experiment_id>.h5`: motion-corrected video per experiment session
+
 
 The instructions below walk through the steps necessary for creating a Jupyter notebook instance and using this data set.  A couple important points:
 
@@ -80,3 +92,10 @@ t, dff = ds.get_dff_traces()
 plt.plot(t, dff[0])
 plt.show()
 ```
+For more detailed examples, take a look at the [Allen SDK documentation page](http://alleninstitute.github.io/AllenSDK/brain_observatory.html).
+
+# Contact
+If you have questions about the data or the Allen SDK, open an issue on the Allen SDK issue tracker or ask a question on Stack Overflow with the ‘allen-sdk’ tag.
+
+# License
+The data in this data set is provided under a non-commercial use policy.  Look at our terms of use for more details: http://www.alleninstitute.org/legal/terms-use/.
