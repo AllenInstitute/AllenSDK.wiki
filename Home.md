@@ -4,6 +4,7 @@ We will be using this page to post announcements of new or changed data, major c
 
 | Date        | Announcement |
 | ----------- | ------------ |
+| Jun 19 2018 | [Use the Allen Brain Observatory - Visual Coding on AWS](https://github.com/AllenInstitute/AllenSDK/wiki/Use-the-Allen-Brain-Observatory-%E2%80%93-Visual-Coding-on-AWS)
 | Jun 14 2018 | [Release Notes (0.14.5) - Data Release](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.14.5)) |
 | Jan 30 2018 | [Release Notes (0.14.4)](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.14.4)) |
 | Oct 19 2017 | [Release Notes (0.14.3) - Data Release](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.14.3)) |
