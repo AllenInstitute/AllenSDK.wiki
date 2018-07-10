@@ -26,9 +26,19 @@ We have also simplified the data structure returned by MouseConnectivityCache.ge
 * ``MouseConnectivityCache()`` ``manifest.json``
 * ``experiments.json``
 
-Specifically, you'll now get a list of dictionaries with the following fields:
+Specifically, `get_experiments` will now return a list of dictionaries with the following fields:
 
-
+* `gender`: `M` / `F`
+* `injection_structures`: list of structure IDs
+* `injection_volume`: volume of the injection site in um^3
+* `injection_x`, `injection_y`, `injection_z`: 3D coordinates inside of injection site 
+* `specimen_name`: more human readable identifier of the data set
+* `strain`: mouse straing
+* `structure_id`: ID of primary injection structure
+* `structure_name`: full name of primary injection structure
+* `transgenic_line`: name of mouse transgenic line
+* `transgenic_line_id`: ID of transgenic line
+* `id`: ID of data set
 
 Additional changes:
 
