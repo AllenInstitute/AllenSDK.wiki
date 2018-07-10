@@ -5,10 +5,30 @@ The 0.14.5 release coincides with the release of additional mouse electrophysiol
 * ``ephys_features.csv``
 * ``morphology_features.csv``
 
-We have also simplified the data structure returned by get_experiments(), so you will be prompted to update your connectivity manifest. To use the simpler format and access the new data, remove the following files:
+Specifically, you'll see that the cell dictionaries returned by get_cells() that have the following flat list of fields:
+
+  * `reporter_status`: `positive` / `negative` (formerly: `cre reporter positive`, `cre reporter negative`)
+  * `cell_soma_location`: now an array of [x,y,z] coordinates
+  * `species`: formerly inside of the "donor" sub-dictionary
+  * `id`: database ID of the cell
+  * `name`: more human readable identifier of the cell
+  * `structure_layer_name`: formerly inside of "cortex_layer" sub-dictionary
+  * `structure_area_id`: non-layer-specific brain area (for mouse cells, this used to be the layer-specific structure record)
+  * `structure_area_abbrev`: abbreviation of brain area name
+  * `transgenic_line`: transgenic line name of the mouse (N/A for human cells)
+  * `dendrite_type`: `spiny` / `aspiny` / `sparsely spiny`
+  * `apical`: apical dendrite completeness in the slice - `intact` / 'NA'
+  * `reconstruction_type`: `None` / `full` / `dendrite-only`
+  * `disease_state`: `None` / `epilepsy` / `tumor`
+
+We have also simplified the data structure returned by MouseConnectivityCache.get_experiments(), so you will be prompted to update your connectivity manifest. To use the simpler format and access the new data, remove the following files:
 
 * ``MouseConnectivityCache()`` ``manifest.json``
 * ``experiments.json``
+
+Specifically, you'll now get a list of dictionaries with the following fields:
+
+
 
 Additional changes:
 
