@@ -20,6 +20,9 @@ Specifically, you'll see that the cell dictionaries returned by get_cells() that
   * `apical`: apical dendrite completeness in the slice - `intact` / 'NA'
   * `reconstruction_type`: `None` / `full` / `dendrite-only`
   * `disease_state`: `None` / `epilepsy` / `tumor`
+  * `donor_id`: unique ID of the donor
+  * `structure_hemisphere`: hemisphere from which the sample was taken
+  * `normalized_depth`: relative position [0,1] between pia and white matter in the cortex
 
 We have also simplified the data structure returned by MouseConnectivityCache.get_experiments(), so you will be prompted to update your connectivity manifest. To use the simpler format and access the new data, remove the following files:
 
@@ -33,7 +36,7 @@ Specifically, `get_experiments` will now return a list of dictionaries with the 
 * `injection_volume`: volume of the injection site in um^3
 * `injection_x`, `injection_y`, `injection_z`: 3D coordinates inside of injection site 
 * `specimen_name`: more human readable identifier of the data set
-* `strain`: mouse straing
+* `strain`: mouse strain
 * `structure_id`: ID of primary injection structure
 * `structure_name`: full name of primary injection structure
 * `transgenic_line`: name of mouse transgenic line
