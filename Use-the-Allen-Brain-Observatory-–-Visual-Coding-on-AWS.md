@@ -46,8 +46,9 @@ The instructions below walk through the steps necessary for creating a Jupyter n
 **Option 1: Create a Jupyter Notebook Instance via a Launch Button**
 
 1. Click on [![](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=allen-brain-observatory&templateURL=https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml)
-2. Continue clicking next until you get to the review page.
-3. On the review page, check the checkbox that allows the AWS Cloudformation to create roles and click on Create.
+2. Enter values for Stack name (default is allen-brain-observatory) and Username
+3. Continue clicking next until you get to the review page.
+4. On the review page, check the checkbox that allows the AWS Cloudformation to create roles and click on Create.
 You will be redirected to the Cloudformation page. Wait for the template to be created.
 
 You can check the status of the notebook instance [here](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances). The URL of the notebook instance is the following: https://allen-brain-observatory.notebook.us-west-2.sagemaker.aws/tree
@@ -57,7 +58,7 @@ You can check the status of the notebook instance [here](https://us-west-2.conso
 1. Install the AWS CLI by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/installing.html).
 2. Configure your machine to use your AWS account by following [these instructions](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).
 3. Download the template from [here](https://s3-us-west-2.amazonaws.com/allen-brain-observatory-templates/cloudformation/allen-brain-observatory-sagemaker.yml).
-4. Run the following command in the directory where you downloaded the template and wait for the instance to be created
+4. Run the following command in the directory where you downloaded the template and wait for the instance to be created.
 ```
 aws cloudformation create-stack --stack-name allen-brain-observatory --parameters ParameterKey=Username,ParameterValue={username} --template-body file://./allen-brain-observatory-sagemaker.yml --capabilities CAPABILITY_IAM
 ```
