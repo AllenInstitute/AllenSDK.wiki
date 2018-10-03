@@ -11,7 +11,7 @@ Users now have access to methods for accessing new data derived from fluorescenc
 
 **Note**: we addressed GitHub issue #69 and a more general time alignment error in our processing pipeline. Handling of additional frame pulses has been corrected, resulting in 2-photon movie frames being assigned times 30ms earlier than before. We have updated all previously published NWB files accordingly. Delete these files and re-download them to access updated time stamps.
 
-This release also contains more mouse and human data in the Allen Cell Types Database. To access the new data, remove the following files from your CellTypesCache manifest directory:
+This release also contains more mouse and human data in the Allen Cell Types Database. To access the new data, remove the following files from your `CellTypesCache` manifest directory:
 
 * `manifest.json`
 * `cells.json`
