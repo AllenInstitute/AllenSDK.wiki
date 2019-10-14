@@ -4,7 +4,7 @@ We will be using this page to post announcements of new or changed data, major c
 
 | Date        | Announcement |
 | ----------- | ------------ |
-| May 23 2019 | [Release Notes (1.02) - Data Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.0.2)
+| Oct 3 2019 | [Release Notes (1.02) - Data Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.0.2)
 | May 23 2019 | [Release Notes (0.16.3) - Bug Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v0.16.3)
 | Apr 23 2019 | [Release Notes (0.16.2) - Feature Release](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.16.2))
 | Mar 14 2019  | [Release Notes (0.16.1) - Bug Release](https://github.com/AllenInstitute/AllenSDK/wiki/Release-Notes-(0.16.1)) |
