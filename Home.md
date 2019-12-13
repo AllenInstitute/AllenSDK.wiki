@@ -7,6 +7,8 @@ Questions & discussion are welcome in the Allen Brain Map Community Forum:  http
 
 | Date        | Announcement |
 | ----------- | ------------ |
+| Dec 12 2019 | [Release Notes (1.3.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.3.0)
+| Nov 21 2019 | [Release Notes (1.2.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.2.0)
 | Oct 31 2019 | [Release Notes (1.1.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.1.0)
 | Oct 14 2019 | [Release Notes (1.02) - Data Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.0.2)
 | May 23 2019 | [Release Notes (0.16.3) - Bug Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v0.16.3)
