@@ -7,10 +7,10 @@ Questions & discussion are welcome in the Allen Brain Map Community Forum:  http
 
 | Date        | Announcement |
 | ----------- | ------------ |
-| September 3 2020 | [Release Notes (2.2.0) - Bug Fixes and QOL Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.2.0)
-| July 17 2020 | [Release Notes (2.1.0) - Bug Fixes and Feature Fix](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.1.0)
-| June 11 2020 | [Release Notes (2.0.0) - Major Version Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.0.0)
-| June 8 2020 | [Release Notes (1.8.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.8.0)
+| Sep 3 2020 | [Release Notes (2.2.0) - Bug Fixes and QOL Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.2.0)
+| Jul 17 2020 | [Release Notes (2.1.0) - Bug Fixes and Feature Fix](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.1.0)
+| Jun 11 2020 | [Release Notes (2.0.0) - Major Version Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.0.0)
+| Jun 8 2020 | [Release Notes (1.8.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.8.0)
 | May 5  2020 | [Release Notes (1.7.1) - Bug Fix Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.7.1)
 | Apr 29 2020 | [Release Notes (1.7.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.7.0)
 | Mar 24 2020 | [Release Notes (1.6.0) - Feature Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v1.6.0)
