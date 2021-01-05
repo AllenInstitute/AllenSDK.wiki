@@ -7,6 +7,7 @@ Questions & discussion are welcome in the Allen Brain Map Community Forum:  http
 
 | Date        | Announcement |
 | ----------- | ------------ |
+| Jan 04 2020 | [Release Notes (2.4.1) - Bug Fix Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.4.1)
 | Dec 21 2020 |[Release Notes (2.4.0) - Bug Fixes and Updates](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.4.0)
 | Oct 20 2020 | [Release Notes (2.3.2) - Bug Fix Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.3.2)
 | Oct 14 2020 | [Release Notes (2.3.1) - Bug Fix Release](https://github.com/AllenInstitute/AllenSDK/releases/tag/v2.3.1)
